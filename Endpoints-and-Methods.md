@@ -38,7 +38,7 @@ Client (App) ---> [POST /auth/login] ---> PaySecure API ---> Authentication Serv
      |                  |                         |                      |
      |<------ Response with Token ---------------|                      |
 ```
-Transaction Creation
+**Transaction Creation**
 
 The transaction creation endpoint is used to create new transactions.
 
