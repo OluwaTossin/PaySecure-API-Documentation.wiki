@@ -64,7 +64,7 @@ Host: api.paysecure.com
 Authorization: Bearer your_api_key_here
 Content-Type: application/json
 ```
-API Architecture Diagram
+## API Architecture Diagram
 
 This architectural diagram illustrates the logical flow of the PaySecure API system:
 
