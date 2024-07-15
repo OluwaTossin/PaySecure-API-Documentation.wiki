@@ -40,20 +40,29 @@ To ensure secure access to the PaySecure API, all requests must be authenticated
    - Copy the generated API key and store it securely.
 
 **Example API Key:**
+```
+api_key = "your_api_key_here"
+```
 
 
 **Using API Key for Authentication:**
 
 To authenticate API requests, include the API key in the `Authorization` header:
 
-```http
-Authorization: Bearer your_api_key_here
+```
+http Authorization: Bearer your_api_key_here
 
-Authorization Methods:
-
+```
+Authorization Methods
 User-Level Authorization: Ensures that actions are performed by authenticated users. Each user has a unique API key with specific permissions.
 Application-Level Authorization: Grants API access to applications. Each application has a unique API key with defined scopes and permissions.
-Example Authorization Header:
 
+Example Authorization Header:
+```
+GET /transactions HTTP/1.1
+Host: api.paysecure.com
+Authorization: Bearer your_api_key_here
+Content-Type: application/json
+```
 API Architecture Diagram
 The following text-based architectural diagram illustrates the logical flow of the PaySecure API system:
