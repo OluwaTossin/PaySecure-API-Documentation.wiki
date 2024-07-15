@@ -73,3 +73,20 @@ Once you have your API key and sandbox environment set up, you can make your fir
        "cvv": "123"
      }
    }'
+```
+
+3. **Verify the Response:**
+
+Upon successful execution, you should receive a response with transaction details.
+Example response:
+
+```
+{
+  "transaction_id": "txn_123456789",
+  "status": "success",
+  "amount": 1000,
+  "currency": "USD",
+  "description": "Test Transaction"
+}
+
+```
