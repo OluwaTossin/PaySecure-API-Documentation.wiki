@@ -65,7 +65,8 @@ Authorization: Bearer your_api_key_here
 Content-Type: application/json
 ```
 API Architecture Diagram
-The following text-based architectural diagram illustrates the logical flow of the PaySecure API system:
+
+This architectural diagram illustrates the logical flow of the PaySecure API system:
 
   ![Arch digaram](https://github.com/OluwaTossin/PaySecure-API-Documentation-Images/blob/main/Arch%20digaram.png)
 
