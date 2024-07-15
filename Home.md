@@ -66,6 +66,7 @@ Content-Type: application/json
 ```
 API Architecture Diagram
 The following text-based architectural diagram illustrates the logical flow of the PaySecure API system:
-![Arch digaram](https://github.com/OluwaTossin/PaySecure-API-Documentation-Images/blob/main/Arch%20digaram.png)
+
+  ![Arch digaram](https://github.com/OluwaTossin/PaySecure-API-Documentation-Images/blob/main/Arch%20digaram.png)
 
 [Next: Getting Started](./Getting-Started)
