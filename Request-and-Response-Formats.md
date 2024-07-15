@@ -20,7 +20,7 @@ The PaySecure API uses JSON format for both requests and responses. This ensures
   }
 }
 ```
-**Sample Request and Response Examples**
+## Sample Request and Response Examples
 
 Sample Request
 Endpoint: POST /transactions
@@ -42,11 +42,28 @@ Content-Type: application/json
   }
 }
 ```
-Sample Response
+**Sample Response**
 ```
+{
 HTTP/1.1 201 Created
 Content-Type: application/json
-
+  "transaction_id": "txn_123456789",
+  "status": "pending",
+  "amount": 1000,
+  "currency": "USD",
+  "description": "Test Transaction",
+  "payment_method": {
+    "type": "credit_card",
+    "card_number": "4111111111111111",
+    "expiry_month": "12",
+    "expiry_year": "2025",
+    "cvv": "123"
+  },
+  "created_at": "2023-07-15T12:34:56Z"
+}
+```
+**JSON Example:**
+```
 {
   "transaction_id": "txn_123456789",
   "status": "pending",
@@ -63,25 +80,7 @@ Content-Type: application/json
   "created_at": "2023-07-15T12:34:56Z"
 }
 ```
-JSON Example:
-```
-{
-  "transaction_id": "txn_123456789",
-  "status": "pending",
-  "amount": 1000,
-  "currency": "USD",
-  "description": "Test Transaction",
-  "payment_method": {
-    "type": "credit_card",
-    "card_number": "4111111111111111",
-    "expiry_month": "12",
-    "expiry_year": "2025",
-    "cvv": "123"
-  },
-  "created_at": "2023-07-15T12:34:56Z"
-}
-```
-**Error Codes and Handling**
+## Error Codes and Handling
 
 The PaySecure API returns appropriate HTTP status codes for different types of errors. Here are some common error codes and their meanings:
 
@@ -110,7 +109,7 @@ Content-Type: application/json
   }
 }
 ```
-Response:
+**Response:**
 ```
 HTTP/1.1 401 Unauthorized
 Content-Type: application/json
@@ -122,7 +121,7 @@ Content-Type: application/json
   }
 }
 ```
-Error Message Example:
+**Error Message Example:**
 ```
 {
   "error": {
