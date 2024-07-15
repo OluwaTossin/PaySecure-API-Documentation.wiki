@@ -21,7 +21,7 @@ Content-Type: application/json
 }
 ```
 ```
-Response:
+**Response:**
 HTTP/1.1 200 OK
 Content-Type: application/json
 
@@ -31,7 +31,7 @@ Content-Type: application/json
   "expires_in": 3600
 }
 ```
-Diagram of Request/Response Flow:
+**Diagram of Request/Response Flow:**
 ```
 Client (App) ---> [POST /auth/login] ---> PaySecure API ---> Authentication Service
      |                  |                         |                      |
@@ -44,7 +44,7 @@ The transaction creation endpoint is used to create new transactions.
 
 Endpoint: POST /transactions
 
-Request:
+**Request:**
 ```
 POST /transactions HTTP/1.1
 Host: api.paysecure.com
@@ -64,7 +64,7 @@ Content-Type: application/json
   }
 }
 ```
-Response:
+**Response:**
 ```
 HTTP/1.1 201 Created
 Content-Type: application/json
@@ -85,7 +85,7 @@ Content-Type: application/json
   "created_at": "2023-07-15T12:34:56Z"
 }
 ```
-Diagram of Request/Response Flow:
+**Diagram of Request/Response Flow:**
 ```
 Client (App) ---> [POST /transactions] ---> PaySecure API ---> Payment Gateway
      |                     |                         |                     |
@@ -93,12 +93,12 @@ Client (App) ---> [POST /transactions] ---> PaySecure API ---> Payment Gateway
      |<------ Response with Transaction Details ----|                     |
 
 ```
-Payment Processing
+**Payment Processing**
 The payment processing endpoint is used to process payments for existing transactions.
 
 Endpoint: POST /transactions/{transaction_id}/process
 
-Request:
+**Request:**
 ```
 POST /transactions/txn_123456789/process HTTP/1.1
 Host: api.paysecure.com
@@ -115,7 +115,7 @@ Content-Type: application/json
   }
 }
 ```
-Response:
+**Response:**
 ```
 HTTP/1.1 200 OK
 Content-Type: application/json
@@ -136,7 +136,7 @@ Content-Type: application/json
   "processed_at": "2023-07-15T12:35:00Z"
 }
 ```
-Diagram of Request/Response Flow:
+**Diagram of Request/Response Flow:**
 ```
 Client (App) ---> [POST /transactions/{transaction_id}/process] ---> PaySecure API ---> Payment Gateway
      |                                 |                             |                     |
@@ -148,7 +148,7 @@ The refunds and chargebacks endpoint is used to handle refunds and chargebacks f
 
 Endpoint: POST /transactions/{transaction_id}/refund
 
-Request:
+**Request:**
 ```
 POST /transactions/txn_123456789/refund HTTP/1.1
 Host: api.paysecure.com
@@ -160,7 +160,7 @@ Content-Type: application/json
   "reason": "Customer request"
 }
 ```
-Response:
+**Response:**
 ```
 HTTP/1.1 200 OK
 Content-Type: application/json
@@ -175,26 +175,26 @@ Content-Type: application/json
   "refunded_at": "2023-07-15T12:36:00Z"
 }
 ```
-Diagram of Request/Response Flow:
+**Diagram of Request/Response Flow:**
 ```
 Client (App) ---> [POST /transactions/{transaction_id}/refund] ---> PaySecure API ---> Payment Gateway
      |                                  |                             |                     |
      |                                  |                             |                     |
      |<------ Response with Refund Status --------------------------|                     |
 ```
-Transaction History
+**Transaction History**
 The transaction history endpoint is used to retrieve the history of transactions.
 
 Endpoint: GET /transactions
 
-Request:
+**Request:**
 ```
 GET /transactions HTTP/1.1
 Host: api.paysecure.com
 Authorization: Bearer your_access_token
 Content-Type: application/json
 ```
-Response:
+**Response:**
 ```
 HTTP/1.1 200 OK
 Content-Type: application/json
@@ -218,7 +218,7 @@ Content-Type: application/json
   }
 ]
 ```
-Diagram of Request/Response Flow:
+**Diagram of Request/Response Flow:**
 ```
 Client (App) ---> [GET /transactions] ---> PaySecure API ---> Transaction Database
      |                  |                          |                       |
