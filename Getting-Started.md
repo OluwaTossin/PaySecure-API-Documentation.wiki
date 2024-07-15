@@ -57,7 +57,7 @@ Once you have your API key and sandbox environment set up, you can make your fir
 2. **Create a Test Transaction:**
    - Use the following cURL command to create a test transaction:
 
-   ```bash
+```
    curl -X POST https://api.paysecure.com/v1/transactions \
    -H "Authorization: Bearer your_api_key_here" \
    -H "Content-Type: application/json" \
@@ -72,7 +72,7 @@ Once you have your API key and sandbox environment set up, you can make your fir
        "expiry_year": "2025",
        "cvv": "123"
      }
-   }'
+   }
 ```
 
 3. **Verify the Response:**
