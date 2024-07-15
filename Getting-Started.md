@@ -90,3 +90,4 @@ Example response:
 }
 
 ```
+**Next: [Endpoints and Methods](Endpoints-and-Methods)**
