@@ -143,7 +143,8 @@ Client (App) ---> [POST /transactions/{transaction_id}/process] ---> PaySecure A
      |                                 |                             |                     |
      |<------ Response with Payment Status -------------------------|                     |
 ```
-Refunds and Chargebacks
+**Refunds and Chargebacks**
+
 The refunds and chargebacks endpoint is used to handle refunds and chargebacks for transactions.
 
 Endpoint: POST /transactions/{transaction_id}/refund
@@ -183,9 +184,10 @@ Client (App) ---> [POST /transactions/{transaction_id}/refund] ---> PaySecure AP
      |<------ Response with Refund Status --------------------------|                     |
 ```
 **Transaction History**
+
 The transaction history endpoint is used to retrieve the history of transactions.
 
-Endpoint: GET /transactions
+**Endpoint: GET /transactions**
 
 **Request:**
 ```
