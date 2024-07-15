@@ -80,3 +80,4 @@ To illustrate how to handle rate limit errors, here is an example flowchart:
 ```
 [Send API Request] ---> [Receive 429 Too Many Requests] ---> [Implement Exponential Backoff] ---> [Retry After Delay]
 ```
+[Next: Security Considerations(./Security-Considerations)
