@@ -1,71 +1,48 @@
-## 2. Getting Started
+# Getting Started - Enhanced Documentation Available
 
-### API Key Generation
+⚠️ **This content has been enhanced and integrated into the main documentation with improved organization and professional formatting.**
 
-To start using the PaySecure API, you need to generate an API key. This key will authenticate your requests and ensure secure communication between your application and the PaySecure API.
+## Access Enhanced Getting Started Guide
 
-**Steps to Generate an API Key:**
+For the complete Getting Started guide with step-by-step instructions, screenshots, and updated content, please visit:
 
-1. **Log in to PaySecure Dashboard:**
-   - Navigate to the [PaySecure Dashboard](https://dashboard.paysecure.com) and log in with your credentials.
-   
-   ![Login Page](https://github.com/OluwaTossin/PaySecure-API-Documentation-Images/blob/main/Login%20to%20PaySecure.png)
+**[Getting Started with PaySecure API](https://github.com/OluwaTossin/PaySecure-API-Documentation/blob/main/docs/getting-started/getting-started.md)**
 
-2. **Access API Key Section:**
-   - Click on the "API Keys" tab in the navigation bar.
+### Enhanced Getting Started Includes:
 
-3. **Generate a New API Key:**
-   - Click on the "Generate New API Key" button.
-   - Provide a name for the API key (e.g., "Development Key").
-   - Select the appropriate permissions (read, write, etc.).
-   - Click "Generate" to create the API key.
-   
-   ![API Key Generation](https://github.com/OluwaTossin/PaySecure-API-Documentation-Images/blob/main/API%20Key%20Generation%20Page.png)
+- **[Introduction](https://github.com/OluwaTossin/PaySecure-API-Documentation/blob/main/docs/getting-started/introduction.md)**
+  - Complete API overview and key features
+  - Purpose and use cases
+  - Benefits for developers
 
-4. **Copy and Secure Your API Key:**
-   - Copy the generated API key and store it securely. Do not share this key publicly.
+- **[Authentication Guide](https://github.com/OluwaTossin/PaySecure-API-Documentation/blob/main/docs/getting-started/authentication.md)**
+  - API key generation process
+  - Authentication methods
+  - Authorization best practices
 
-### Sandbox Environment Setup
+- **[API Architecture](https://github.com/OluwaTossin/PaySecure-API-Documentation/blob/main/docs/getting-started/architecture.md)**
+  - System architecture diagram
+  - Integration flow
+  - Technical overview
 
-The sandbox environment allows you to test the PaySecure API without processing real transactions. This is ideal for development and testing purposes.
+- **[First Steps Guide](https://github.com/OluwaTossin/PaySecure-API-Documentation/blob/main/docs/getting-started/getting-started.md)**
+  - Sandbox environment setup with screenshots
+  - Making your first API call
+  - Verifying responses
 
-**Steps to Set Up Sandbox Environment:**
+## Enhanced Documentation Features
 
-1. **Access Sandbox Settings:**
-   - Navigate to the "Settings" tab in the PaySecure Dashboard.
-   - Select "Sandbox Environment" from the dropdown menu.
-   
-   ![Sandbox Settings](https://github.com/OluwaTossin/PaySecure-API-Documentation-Images/blob/main/Sandbox%20Settings.png)
+The migrated documentation includes:
+- **Improved Organization**: Content structured by workflow and tasks
+- **Visual Aids**: Screenshots and diagrams from the images repository
+- **Code Examples**: Practical examples in multiple formats
+- **Better Accessibility**: Proper heading structure and screen reader support
+- **Regular Updates**: Version-controlled content with change tracking
 
-2. **Configure Sandbox Parameters:**
-   - Enable the sandbox mode by toggling the switch.
-   - Set up test payment methods and accounts.
-   - Save the changes to activate the sandbox environment.
-   
-   ![Sandbox Configuration](https://github.com/OluwaTossin/PaySecure-API-Documentation-Images/blob/main/Sandbox%20Configuration.png)
+---
 
-### Making Your First API Call
+*This wiki page is maintained for reference. Please use the enhanced documentation linked above for current getting started information.*
 
-Once you have your API key and sandbox environment set up, you can make your first API call. This example demonstrates how to create a test transaction.
-
-**Steps to Make Your First API Call:**
-
-1. **Set Up Your HTTP Client:**
-   - You can use any HTTP client (e.g., Postman, cURL) to make API calls.
-   - For this example, we will use cURL.
-
-2. **Create a Test Transaction:**
-   - Use the following cURL command to create a test transaction:
-
-```
-   curl -X POST https://api.paysecure.com/v1/transactions \
-   -H "Authorization: Bearer your_api_key_here" \
-   -H "Content-Type: application/json" \
-   -d '{
-     "amount": 1000,
-     "currency": "USD",
-     "description": "Test Transaction",
-     "payment_method": {
        "type": "credit_card",
        "card_number": "4111111111111111",
        "expiry_month": "12",

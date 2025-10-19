@@ -1,70 +1,59 @@
 # PaySecure API Documentation
 
-## 1. Introduction
+⚠️ **This wiki has been migrated to an enhanced documentation system in the main repository.**
 
-### Overview of PaySecure API
+## Complete Documentation
 
-PaySecure API is a powerful and flexible API designed to facilitate secure payment processing for businesses of all sizes. It offers a comprehensive suite of endpoints that allow you to manage user authentication, transaction creation, payment processing, refunds, chargebacks, and transaction history. With PaySecure API, businesses can easily integrate payment processing capabilities into their applications, ensuring a seamless and efficient payment experience for their customers.
+For the full PaySecure API documentation with improved navigation and updated content, please visit:
 
-**Key Features of PaySecure API:**
+**[PaySecure API Documentation](https://github.com/OluwaTossin/PaySecure-API-Documentation/tree/main/docs)**
 
-- **User Authentication:** Securely authenticate users to ensure that only authorized individuals can perform payment-related actions.
-- **Transaction Creation:** Create and manage transactions with ease, including setting up one-time and recurring payments.
-- **Payment Processing:** Handle payments securely and efficiently, supporting multiple payment methods.
-- **Refunds and Chargebacks:** Manage refunds and chargebacks to address customer concerns and disputes.
-- **Transaction History:** Access detailed transaction history for auditing and reporting purposes.
+## Quick Navigation
 
-### Purpose of the API
+### Getting Started
+- **[Introduction](https://github.com/OluwaTossin/PaySecure-API-Documentation/blob/main/docs/getting-started/introduction.md)** - Overview and key features
+- **[Authentication](https://github.com/OluwaTossin/PaySecure-API-Documentation/blob/main/docs/getting-started/authentication.md)** - API key generation and authorization
+- **[API Architecture](https://github.com/OluwaTossin/PaySecure-API-Documentation/blob/main/docs/getting-started/architecture.md)** - System architecture diagram
+- **[Getting Started Guide](https://github.com/OluwaTossin/PaySecure-API-Documentation/blob/main/docs/getting-started/getting-started.md)** - First steps and sandbox setup
 
-The primary purpose of the PaySecure API is to provide a robust and secure solution for payment processing that can be easily integrated into various applications. By using the PaySecure API, businesses can:
+### API Reference
+- **[Endpoints and Methods](https://github.com/OluwaTossin/PaySecure-API-Documentation/blob/main/docs/api-reference/endpoints.md)** - Complete endpoint documentation
+- **[Request and Response Formats](https://github.com/OluwaTossin/PaySecure-API-Documentation/blob/main/docs/api-reference/formats.md)** - JSON structure and examples
+- **[Rate Limiting](https://github.com/OluwaTossin/PaySecure-API-Documentation/blob/main/docs/api-reference/rate-limiting.md)** - Rate limits and throttling
 
-- **Simplify Payment Integration:** Quickly add payment processing capabilities to their applications without extensive development effort.
-- **Enhance Security:** Leverage advanced security features to protect sensitive payment information and comply with industry standards.
-- **Improve Efficiency:** Automate payment processing workflows, reducing manual effort and minimizing errors.
-- **Scale with Business Needs:** Support a wide range of transaction volumes and payment methods, allowing businesses to grow without changing their payment infrastructure.
+### Guides
+- **[Security Considerations](https://github.com/OluwaTossin/PaySecure-API-Documentation/blob/main/docs/guides/security.md)** - Security features and best practices
+- **[Best Practices](https://github.com/OluwaTossin/PaySecure-API-Documentation/blob/main/docs/guides/best-practices.md)** - Development guidelines
 
-### Authentication and Authorization Methods
+### Support
+- **[Support Guide](https://github.com/OluwaTossin/PaySecure-API-Documentation/blob/main/docs/support/support.md)** - Getting help
+- **[Appendices](https://github.com/OluwaTossin/PaySecure-API-Documentation/blob/main/docs/support/appendices.md)** - Glossary and resources
 
-To ensure secure access to the PaySecure API, all requests must be authenticated and authorized. PaySecure API uses API keys for authentication and supports both user-level and application-level authorization.
+## About the Migration
 
-**API Key Generation:**
+The documentation has been restructured and enhanced for better:
 
-1. **Log in to PaySecure Dashboard:**
-   - Navigate to the PaySecure dashboard and log in with your credentials.
+- Navigation and user experience
+- Content organization and structure
+- Visual design and accessibility
+- Cross-referencing and searchability
 
-2. **Generate API Key:**
-   - Go to the "API Keys" section.
-   - Click on "Generate New API Key" and provide a name for the key.
-   - Select the appropriate permissions for the key (read, write, etc.).
-   - Click "Generate" to create the API key.
-   - Copy the generated API key and store it securely.
+The new documentation system provides comprehensive guides for all PaySecure API features, from basic authentication to advanced payment processing workflows.
 
-**Example API Key:**
-```
-api_key = "your_api_key_here"
-```
+## Migration Notice
 
+*Last Updated: October 2024*
 
-**Using API Key for Authentication:**
+This wiki content has been migrated to an enhanced documentation system in the main repository. The new structure provides:
 
-To authenticate API requests, include the API key in the `Authorization` header:
+- Improved navigation and organization
+- Better mobile and accessibility support
+- Enhanced visual design with diagrams
+- Comprehensive cross-referencing
+- Professional formatting standards
 
-```
-http Authorization: Bearer your_api_key_here
+**Please use the links above to access the current documentation.**
 
-```
-Authorization Methods
-User-Level Authorization: Ensures that actions are performed by authenticated users. Each user has a unique API key with specific permissions.
-Application-Level Authorization: Grants API access to applications. Each application has a unique API key with defined scopes and permissions.
-
-Example Authorization Header:
-```
-GET /transactions HTTP/1.1
-Host: api.paysecure.com
-Authorization: Bearer your_api_key_here
-Content-Type: application/json
-```
-## API Architecture Diagram
 
 This architectural diagram illustrates the logical flow of the PaySecure API system:
 
